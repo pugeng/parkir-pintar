@@ -1,0 +1,6 @@
+name: smart_parking_system
+description: Aplikasi konsol Parkir Pintar Kampus untuk project akhir PBO Dart.
+version: 1.0.0
+publish_to: none
+environment:
+  sdk: '>=3.0.0 <4.0.0'
