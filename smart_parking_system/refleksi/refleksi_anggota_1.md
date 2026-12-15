@@ -1,16 +1,21 @@
-# Refleksi Anggota 1 — [I_Komang_Agus_Saputra], [362556301024]
+# Refleksi Anggota 1 – [I Komang Agus Saputra], [362556301024]
 
-1. **Keputusan desain tersulit**  
-   Menentukan slot yang cocok untuk setiap kendaraan. Kami membuat slot charger khusus untuk mobil listrik yang ingin mengisi daya.
+1. **Keputusan desain yang paling menantang**
 
-2. **Bagian kode yang sulit dipahami**  
-   Saya perlu memahami cara kerja `tempati()` dan `kosongkan()` untuk mengubah status slot saat kendaraan masuk dan keluar.
+   Salah satu hal yang cukup sulit adalah menentukan pembagian slot parkir sesuai dengan jenis kendaraan. Kami perlu mempertimbangkan kebutuhan setiap kendaraan agar penggunaan area parkir menjadi lebih teratur, termasuk menyediakan tempat khusus untuk mobil listrik yang membutuhkan fasilitas pengisian daya.
 
-3. **Saran AI yang perlu diperiksa**  
-   Saran batas parkir 24 jam ternyata kurang cocok karena bisa membuat transaksi sulit diselesaikan. Akhirnya, kelompok memilih aturan lain.
+2. **Bagian program yang masih membingungkan**
 
-4. **Hal yang akan diperbaiki**  
-   Saya akan merancang aturan slot dan alur kendaraan masuk-keluar lebih awal agar program lebih mudah dibuat dan diuji.
+   Saya masih perlu mempelajari lebih dalam penggunaan fungsi `tempati()` dan `kosongkan()`, terutama bagaimana kedua fungsi tersebut bekerja dalam memperbarui kondisi slot parkir ketika kendaraan masuk maupun meninggalkan area parkir.
 
-5. **Pernyataan**  
-   Saya menggunakan AI sebagai alat bantu selama pengerjaan. Hasilnya tetap perlu saya periksa dan sesuaikan dengan kebutuhan proyek.
+3. **Rekomendasi AI yang perlu dipertimbangkan kembali**
+
+   Salah satu masukan AI adalah menerapkan batas waktu parkir selama 24 jam. Setelah didiskusikan, kami menilai aturan tersebut belum tentu sesuai dengan kebutuhan sistem karena dapat membatasi pengguna dalam menyelesaikan aktivitas parkirnya. Oleh sebab itu, kami memutuskan untuk mempertimbangkan aturan yang lebih sesuai.
+
+4. **Hal yang ingin ditingkatkan**
+
+   Ke depannya, saya ingin menyusun rancangan sistem dengan lebih matang, khususnya dalam menentukan pembagian slot dan mekanisme kendaraan saat masuk serta keluar. Dengan perencanaan yang lebih baik, proses pembuatan dan pengujian program dapat berjalan lebih efektif.
+
+5. **Pernyataan penggunaan AI**
+
+   Dalam menyelesaikan tugas ini, saya memanfaatkan AI untuk membantu mencari ide dan memahami beberapa bagian program. Namun, setiap saran dan hasil yang diberikan tetap saya evaluasi kembali agar sesuai dengan kebutuhan serta ketentuan proyek yang dikerjakan.
